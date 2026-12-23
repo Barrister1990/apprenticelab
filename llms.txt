@@ -2,12 +2,12 @@
 
 > Apprentice Lab is a software development and technology training company based in Frisco, Texas. It builds websites, mobile apps and custom software, and it offers online training in web development, mobile app development, UX/UI design and basic computing.
 
-Official website: https://apprenticelab.tech/
+Official website: https://www.apprenticelab.tech/
 
 ## Key facts
 
 - Name: Apprentice Lab
-- Website: https://apprenticelab.tech/
+- Website: https://www.apprenticelab.tech/
 - Address: 5570 FM 432 Suite 250, Frisco, TX 75036, USA
 - Phone: +1 469 604-1967
 - Email: info@apprenticelab.tech
@@ -18,21 +18,21 @@ Official website: https://apprenticelab.tech/
 
 ## Services
 
-- [Services overview](https://apprenticelab.tech/services): Website design and development, mobile app development, custom software and tech training.
-- [Website development](https://apprenticelab.tech/website-development): Custom websites, eCommerce stores, web applications and web development training.
-- [Mobile app development](https://apprenticelab.tech/mobile-app-development): iOS and Android apps using React Native, Flutter and native technologies, plus mobile app training.
-- [Software solutions](https://apprenticelab.tech/software-solutions): Custom software, enterprise software, web applications, software integration and cloud solutions.
-- [Training program](https://apprenticelab.tech/training-program): Online courses in web development, mobile app development, UX/UI design and basic computing.
+- [Services overview](https://www.apprenticelab.tech/services): Website design and development, mobile app development, custom software and tech training.
+- [Website development](https://www.apprenticelab.tech/website-development): Custom websites, eCommerce stores, web applications and web development training.
+- [Mobile app development](https://www.apprenticelab.tech/mobile-app-development): iOS and Android apps using React Native, Flutter and native technologies, plus mobile app training.
+- [Software solutions](https://www.apprenticelab.tech/software-solutions): Custom software, enterprise software, web applications, software integration and cloud solutions.
+- [Training program](https://www.apprenticelab.tech/training-program): Online courses in web development, mobile app development, UX/UI design and basic computing.
 
 ## Company
 
-- [About Apprentice Lab](https://apprenticelab.tech/about)
-- [FAQ](https://apprenticelab.tech/faq)
-- [Contact](https://apprenticelab.tech/contact)
-- [Book an appointment](https://apprenticelab.tech/appointment)
+- [About Apprentice Lab](https://www.apprenticelab.tech/about)
+- [FAQ](https://www.apprenticelab.tech/faq)
+- [Contact](https://www.apprenticelab.tech/contact)
+- [Book an appointment](https://www.apprenticelab.tech/appointment)
 
 ## Optional
 
-- [Full site content](https://apprenticelab.tech/llms-full.txt)
+- [Full site content](https://www.apprenticelab.tech/llms-full.txt)
 - [Instagram](https://www.instagram.com/apprentice_lab/)
 - [LinkedIn](https://www.linkedin.com/company/apprenticelab)

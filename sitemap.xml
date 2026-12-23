@@ -2,50 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://apprenticelab.tech/</loc>
+    <loc>https://www.apprenticelab.tech/</loc>
     <lastmod>2026-12-23</lastmod>
-    <image:image><image:loc>https://apprenticelab.tech/img/og-image.jpg</image:loc></image:image>
-    <image:image><image:loc>https://apprenticelab.tech/img/web-development.webp</image:loc></image:image>
-    <image:image><image:loc>https://apprenticelab.tech/img/mobile-app-development.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.apprenticelab.tech/img/og-image.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.apprenticelab.tech/img/web-development.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.apprenticelab.tech/img/mobile-app-development.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://apprenticelab.tech/services</loc>
-    <lastmod>2026-12-23</lastmod>
-  </url>
-  <url>
-    <loc>https://apprenticelab.tech/website-development</loc>
-    <lastmod>2026-12-23</lastmod>
-    <image:image><image:loc>https://apprenticelab.tech/img/web-development.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://apprenticelab.tech/mobile-app-development</loc>
-    <lastmod>2026-12-23</lastmod>
-    <image:image><image:loc>https://apprenticelab.tech/img/mobile-app-development.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://apprenticelab.tech/software-solutions</loc>
-    <lastmod>2026-12-23</lastmod>
-    <image:image><image:loc>https://apprenticelab.tech/img/software-consulting.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://apprenticelab.tech/training-program</loc>
-    <lastmod>2026-12-23</lastmod>
-    <image:image><image:loc>https://apprenticelab.tech/img/tech-training.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://apprenticelab.tech/about</loc>
+    <loc>https://www.apprenticelab.tech/services</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
-    <loc>https://apprenticelab.tech/faq</loc>
+    <loc>https://www.apprenticelab.tech/website-development</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://www.apprenticelab.tech/img/web-development.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.apprenticelab.tech/mobile-app-development</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://www.apprenticelab.tech/img/mobile-app-development.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.apprenticelab.tech/software-solutions</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://www.apprenticelab.tech/img/software-consulting.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.apprenticelab.tech/training-program</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://www.apprenticelab.tech/img/tech-training.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.apprenticelab.tech/about</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
-    <loc>https://apprenticelab.tech/contact</loc>
+    <loc>https://www.apprenticelab.tech/faq</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
-    <loc>https://apprenticelab.tech/appointment</loc>
+    <loc>https://www.apprenticelab.tech/contact</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.apprenticelab.tech/appointment</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>

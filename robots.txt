@@ -1,4 +1,4 @@
-# robots.txt for https://apprenticelab.tech
+# robots.txt for https://www.apprenticelab.tech
 
 User-agent: *
 Allow: /
@@ -47,4 +47,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://apprenticelab.tech/sitemap.xml
+Sitemap: https://www.apprenticelab.tech/sitemap.xml

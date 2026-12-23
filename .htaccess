@@ -1,4 +1,4 @@
-# Apprentice Lab — https://apprenticelab.tech
+# Apprentice Lab — https://www.apprenticelab.tech
 Options -Indexes
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
@@ -10,11 +10,11 @@ ErrorDocument 404 /404.html
   # Force HTTPS
   RewriteCond %{HTTPS} !=on
   RewriteCond %{HTTP:X-Forwarded-Proto} !https
-  RewriteRule ^ https://apprenticelab.tech%{REQUEST_URI} [R=301,L]
+  RewriteRule ^ https://www.apprenticelab.tech%{REQUEST_URI} [R=301,L]
 
-  # Canonical host: apex domain
-  RewriteCond %{HTTP_HOST} ^www\.apprenticelab\.tech$ [NC]
-  RewriteRule ^ https://apprenticelab.tech%{REQUEST_URI} [R=301,L]
+  # Canonical host: www
+  RewriteCond %{HTTP_HOST} ^apprenticelab\.tech$ [NC]
+  RewriteRule ^ https://www.apprenticelab.tech%{REQUEST_URI} [R=301,L]
 
   # Legacy and duplicate URLs
   RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]

@@ -1,0 +1,24 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/service.html", "destination": "/services", "permanent": true },
+    { "source": "/services.html", "destination": "/services", "permanent": true },
+    { "source": "/training.html", "destination": "/training-program", "permanent": true },
+    { "source": "/training-programs.html", "destination": "/training-program", "permanent": true },
+    { "source": "/training", "destination": "/training-program", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/services", "destination": "/service" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+      ]
+    }
+  ]
+}
