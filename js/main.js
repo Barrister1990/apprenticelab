@@ -1,7 +1,29 @@
 
+(function () {
+  function syncStickyHeader() {
+    var header = document.querySelector(".header");
+    var inner = header && header.querySelector(".header-inner");
+    if (!header || !inner) return;
+    var stick = (window.pageYOffset || document.documentElement.scrollTop) > 100;
+    if (stick && !header.classList.contains("sticky")) {
+      header.style.minHeight = header.offsetHeight + "px";
+      header.classList.add("sticky");
+    } else if (!stick && header.classList.contains("sticky")) {
+      header.classList.remove("sticky");
+      header.style.minHeight = "";
+    }
+  }
+  window.addEventListener("scroll", syncStickyHeader, { passive: true });
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", syncStickyHeader);
+  } else {
+    syncStickyHeader();
+  }
+})();
+
 (function ($) {
   "use strict";
-  $(document).on("ready", function () {
+  $(function () {
     jQuery(window).on("scroll", function () {
       if ($(this).scrollTop() > 200) {
         $("#header .header-inner").addClass("sticky");
@@ -294,6 +316,9 @@
   $(window).on("load", function () {
     $(".preloader").addClass("preloader-deactivate");
   });
+  if (document.readyState === "complete") {
+    $(".preloader").addClass("preloader-deactivate");
+  }
 })(jQuery);
 document.querySelectorAll('.nice-select .option').forEach(option => {
   option.addEventListener('click', function () {
