@@ -506,7 +506,7 @@ Preloader Area CSS
 }
 /* Bread Crumbs */
 .breadcrumbs {
-	background-image: url('../img/bread-bg.jpg');
+	background-image: url('../img/bread-bg.webp');
 	background-size: cover;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -517,7 +517,8 @@ Preloader Area CSS
 	z-index:22;
 	text-align:center;
 }
-.breadcrumbs h2{
+.breadcrumbs h2,
+.breadcrumbs h1{
 	color: #fff;
 	text-transform:capitalize;
 	font-size: 38px;

@@ -1,0 +1,38 @@
+# Apprentice Lab
+
+> Apprentice Lab is a software development and technology training company based in Frisco, Texas. It builds websites, mobile apps and custom software, and it offers online training in web development, mobile app development, UX/UI design and basic computing.
+
+Official website: https://apprenticelab.tech/
+
+## Key facts
+
+- Name: Apprentice Lab
+- Website: https://apprenticelab.tech/
+- Address: 5570 FM 432 Suite 250, Frisco, TX 75036, USA
+- Phone: +1 469 604-1967
+- Email: info@apprenticelab.tech
+- Hours: Monday to Sunday, 9:00 AM to 6:00 PM
+- Founder and CEO: Derrick Yeboah
+- Co-founder and Full Stack Developer: Charles Awuku
+- Administrator: Joyce Adzokatse
+
+## Services
+
+- [Services overview](https://apprenticelab.tech/services): Website design and development, mobile app development, custom software and tech training.
+- [Website development](https://apprenticelab.tech/website-development): Custom websites, eCommerce stores, web applications and web development training.
+- [Mobile app development](https://apprenticelab.tech/mobile-app-development): iOS and Android apps using React Native, Flutter and native technologies, plus mobile app training.
+- [Software solutions](https://apprenticelab.tech/software-solutions): Custom software, enterprise software, web applications, software integration and cloud solutions.
+- [Training program](https://apprenticelab.tech/training-program): Online courses in web development, mobile app development, UX/UI design and basic computing.
+
+## Company
+
+- [About Apprentice Lab](https://apprenticelab.tech/about)
+- [FAQ](https://apprenticelab.tech/faq)
+- [Contact](https://apprenticelab.tech/contact)
+- [Book an appointment](https://apprenticelab.tech/appointment)
+
+## Optional
+
+- [Full site content](https://apprenticelab.tech/llms-full.txt)
+- [Instagram](https://www.instagram.com/apprentice_lab/)
+- [LinkedIn](https://www.linkedin.com/company/apprenticelab)

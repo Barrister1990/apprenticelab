@@ -514,7 +514,8 @@ body {
   .slider.index2 .single-slider .text {
 	margin-top: 150px;
   }
-  .slider .single-slider h1 {
+  .slider .single-slider h1,
+  .slider .single-slider h2 {
 	color: #2c2d3f;
 	font-size: 44px;
 	font-weight: 700;
@@ -522,7 +523,8 @@ body {
 	padding: 0;
 	line-height: 130%;
   }
-  .slider .single-slider h1 span {
+  .slider .single-slider h1 span,
+  .slider .single-slider h2 span {
 	color: #1a76d1;
   }
   .slider .single-slider p {
@@ -586,7 +588,8 @@ body {
   }
   
   /* Slider Animation */
-  .owl-item.active .single-slider h1 {
+  .owl-item.active .single-slider h1,
+  .owl-item.active .single-slider h2 {
 	animation: fadeInUp 1s both 0.6s;
   }
   .owl-item.active .single-slider p {
@@ -675,7 +678,8 @@ body {
 	display: block;
 	color: #fff;
   }
-  .schedule .single-schedule h4 {
+  .schedule .single-schedule h4,
+  .schedule .single-schedule h3 {
 	font-size: 20px;
 	font-weight: 600;
 	display: inline-block;
@@ -983,7 +987,7 @@ body {
 	  Start Call to action CSS
   =================================*/
   .call-action {
-	background-image: url("img/call-bg.jpg");
+	background-image: url("img/call-bg.webp");
 	background-size: cover;
 	background-position: center;
 	position: relative;
@@ -1240,17 +1244,20 @@ body {
 	-moz-transition: all 0.4s ease;
 	transition: all 0.4s ease;
   }
-  .services .single-service h4 {
+  .services .single-service h4,
+  .services .single-service h3 {
 	text-transform: capitalize;
 	margin-bottom: 25px;
 	color: #2c2d3f;
   }
-  .services .single-service h4 a {
+  .services .single-service h4 a,
+  .services .single-service h3 a {
 	color: #2c2d3f;
 	font-size: 20px;
 	font-weight: 600;
   }
-  .services .single-service h4 a:hover {
+  .services .single-service h4 a:hover,
+  .services .single-service h3 a:hover {
 	color: #1a76d1;
   }
   .services .single-service p {
@@ -1291,7 +1298,7 @@ body {
 	font-size: 32px;
   }
   .service-details-inner-left {
-	background-image: url("img/signup-bg.jpg");
+	background-image: url("img/call-bg.webp");
 	background-size: cover;
 	background-position: center center;
 	background-repeat: no-repeat;
@@ -1326,7 +1333,7 @@ body {
 	  Start Testimonials CSS
   ===============================*/
   .testimonials {
-	background-image: url("img/testi-bg.jpg");
+	background-image: url("img/call-bg.webp");
 	background-size: cover;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -1660,7 +1667,7 @@ body {
 	  Start Team CSS
   ======================*/
   .team {
-	background-image: url("img/testi-bg.jpg");
+	background-image: url("img/call-bg.webp");
 	background-size: cover;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -1761,13 +1768,15 @@ body {
 	display: block;
 	margin-bottom: 4px;
   }
-  .team .t-bottom h2 {
+  .team .t-bottom h2,
+  .team .t-bottom h3 {
 	font-size: 18px;
 	text-transform: capitalize;
 	font-weight: 500;
 	color: #2c2d3f;
   }
-  .team .t-bottom h2 a:hover {
+  .team .t-bottom h2 a:hover,
+  .team .t-bottom h3 a:hover {
 	color: #1a76d1;
   }
   /*-- Doctor Details --*/
@@ -2788,7 +2797,7 @@ body {
 	overflow: hidden;
   }
   .login .login-left {
-	background-image: url(img/signup-bg.jpg);
+	background-image: url(img/call-bg.webp);
 	background-size: cover;
 	background-position: center center;
 	background-repeat: no-repeat;
@@ -2942,7 +2951,7 @@ body {
 	overflow: hidden;
   }
   .register .register-left {
-	background-image: url(img/signup-bg.jpg);
+	background-image: url(img/call-bg.webp);
 	background-size: cover;
 	background-position: center center;
 	background-repeat: no-repeat;
@@ -3645,7 +3654,7 @@ body {
   .about-image {
 	width: 100%;
 	height: 100%;
-	background-image: url(img/about-img.jpg);
+	background-image: url(img/about-img.webp);
 	background-position: center center;
 	background-size: cover;
 	background-repeat: no-repeat;
@@ -3814,7 +3823,7 @@ body {
   .our-mission-image {
 	width: 100%;
 	height: 100%;
-	background-image: url(img/mission-img.jpg);
+	background-image: url(img/mission-img.webp);
 	background-position: center center;
 	background-size: cover;
 	background-repeat: no-repeat;
@@ -3980,7 +3989,8 @@ body {
   .footer .single-footer.f-link li a:hover {
 	padding-left: 8px;
   }
-  .footer .single-footer h2 {
+  .footer .single-footer h2,
+  .footer .single-footer h3 {
 	color: #fff;
 	font-size: 20px;
 	font-weight: 600;
@@ -3990,7 +4000,8 @@ body {
 	text-transform: capitalize;
 	position: relative;
   }
-  .footer .single-footer h2::before {
+  .footer .single-footer h2::before,
+  .footer .single-footer h3::before {
 	position: absolute;
 	content: "";
 	left: 0;
@@ -4287,7 +4298,8 @@ body {
 	text-align: right;
   }
   
-  .rtl .footer .single-footer h2::before {
+  .rtl .footer .single-footer h2::before,
+  .footer .single-footer h3::before {
 	left: auto;
 	right: 0;
   }
@@ -4619,3 +4631,30 @@ body {
 	  End RTL Version CSS
   ===========================*/
   
+/* SEO / accessibility helpers */
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  z-index: 99999;
+  background: #0b4aa2;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+.skip-link:focus {
+  top: 12px;
+  color: #fff;
+}
+.sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
